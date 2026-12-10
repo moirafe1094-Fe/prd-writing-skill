@@ -112,7 +112,7 @@ Chapter order: 标题 → 二 → 三 → **(brainstorm gate)** → 四 → 五 
 - Process branches and approval nodes
 - Page/state inventory, page hierarchy and page relations
 - Exception and edge cases
-- Data metric definitions
+- Data metric definitions: ask the user which metrics are **core metrics** and which metrics are involved (new, modified, or related-unchanged). If the PM is unsure, proactively recommend candidate metrics grounded in available **database / schema / data-warehouse definitions** (ask for or inspect schema definitions first if none are in context). For related metrics whose definition and logic are unchanged, record how the feature is expected to cause upward or downward fluctuations.
 
 Output a **solution brief**, then continue field-by-field confirmation for Chapter 四.
 
@@ -215,6 +215,7 @@ Before finalizing:
 - [ ] Chapter 一 is a level-1 heading like the other chapters
 - [ ] First publish (before review): 待拍板事项 lists the open questions, or **无**. Post-review update only: it shows 已定 / 待定 outcomes instead
 - [ ] 3.5 需求成本 is in hours per role, plus cash only for AI / external API
+- [ ] 4.4 数据指标 distinguishes core metrics (`是否核心指标`), covers `新增` / `改动` / `关联未改动`, recommends DB-grounded candidates when the PM is unsure, and explicitly explains expected upward/downward fluctuations for `关联未改动` metrics
 - [ ] Chapter 七 is the 验收清单 table: short 验收项, observable 预期结果, blank 验收结果
 - [ ] Chapter 4.3（1）原型HTML contains the prototype in the Feishu doc: HTML component blocks when HTML exists (no attachment cards, no screenshots of that HTML), images only when no HTML exists. Text-only prototype sections fail this check.
 - [ ] Each prototype group is ordered title → component block → page descriptions.
