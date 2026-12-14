@@ -44,7 +44,7 @@ Keep the seven-chapter structure; write only information that changes product un
 - When a module is not applicable, write **本需求不涉及** under that section (keep the heading).
 - Heading numbering follows the Feishu template: `一、` for chapters, `1、` for sections, `1.1` only in Chapter 一. All chapters, including Chapter 一, are level-1 headings; sections are level-2.
 - Chapter 一 is a summary for reviewers: one filled-in conclusion sentence plus the 关键结论速览 table, one sentence per row. It must not contradict or add scope beyond the later chapters.
-- Chapter 七 heading is **七、验收清单**, written as the 序号 / 验收项 / 预期结果 / 验收结果 / 验收人 table. 验收项 is a short phrase such as 「支持…」「点击后…」「展示…」. Leave 验收结果 blank. Do not write schedules, or repeat background, formulas, and exceptions already covered earlier.
+- Chapter 七 heading is **七、验收清单**, written as the 序号 / 验收项 / 预期结果 / 验收结果 / 验收人 table. 验收项 is a short phrase such as 「支持…」「点击后…」「展示…」. Leave 验收结果 blank for new items. When updating a PRD, keep existing results and reviewers with their original items, even if rows move. If an item with a recorded result is removed or its acceptance criteria change, ask how to handle the old record before writing. Never apply an old result to new criteria. Do not write schedules, or repeat background, formulas, and exceptions already covered earlier.
 
 ---
 
@@ -216,7 +216,7 @@ Before finalizing:
 - [ ] First publish (before review): 待拍板事项 lists the open questions, or **无**. Post-review update only: it shows 已定 / 待定 outcomes instead
 - [ ] 3.5 需求成本 is in hours per role, plus cash only for AI / external API
 - [ ] 4.4 数据指标 distinguishes core metrics (`是否核心指标`), covers `新增` / `改动` / `关联未改动`, recommends DB-grounded candidates when the PM is unsure, and explicitly explains expected upward/downward fluctuations for `关联未改动` metrics
-- [ ] Chapter 七 is the 验收清单 table: short 验收项, observable 预期结果, blank 验收结果
+- [ ] Chapter 七 is the 验收清单 table: short 验收项, observable 预期结果. New items have blank 验收结果 and existing records are preserved unless the user confirmed a change.
 - [ ] Chapter 4.3（1）原型HTML contains the prototype in the Feishu doc: HTML component blocks when HTML exists (no attachment cards, no screenshots of that HTML), images only when no HTML exists. Text-only prototype sections fail this check.
 - [ ] Each prototype group is ordered title → component block → page descriptions.
 - [ ] Embedded HTML scales an inner wrapper, not `html` / `body`. The simulated auto-height check shows no blank strip under any block.
