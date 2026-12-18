@@ -192,6 +192,7 @@ When the target is Feishu:
 
 - Use `lark-doc` to create or update the document.
 - Use `lark-drive` to resolve folder path or personal cloud drive location.
+- Write 4.4 数据指标 as a native Feishu table (`<table>`) with the exact 6 columns: `指标名称` / `类型` / `指标定义与口径` / `变更说明` / `所在页面` / `数据来源`.
 - Insert whiteboard blocks for 4.1 and 4.2 diagrams.
 - Insert the prototype under 4.3（1）原型HTML: HTML component blocks when HTML exists, images only when it does not. A doc with only prototype text is incomplete.
 - After writing, fetch the doc and confirm the `html5-block` count matches the number of HTML files, and that no screenshot of an embedded HTML remains.
@@ -215,7 +216,7 @@ Before finalizing:
 - [ ] Chapter 一 is a level-1 heading like the other chapters
 - [ ] First publish (before review): 待拍板事项 lists the open questions, or **无**. Post-review update only: it shows 已定 / 待定 outcomes instead
 - [ ] 3.5 需求成本 is in hours per role, plus cash only for AI / external API
-- [ ] 4.4 数据指标 distinguishes core metrics (`是否核心指标`), covers `新增` / `改动` / `关联未改动`, recommends DB-grounded candidates when the PM is unsure, and explicitly explains expected upward/downward fluctuations for `关联未改动` metrics
+- [ ] 4.4 数据指标 is written as a native Feishu table (`<table>`) with exact columns `指标名称` / `类型` / `指标定义与口径` / `变更说明` / `所在页面` / `数据来源`, uses types `关联未改动` / `改动` / `新增`, identifies core metrics (with DB-grounded recommendations when the PM is unsure), and notes expected fluctuations in `变更说明` for `关联未改动` metrics when affected
 - [ ] Chapter 七 is the 验收清单 table: short 验收项, observable 预期结果, blank 验收结果
 - [ ] Chapter 4.3（1）原型HTML contains the prototype in the Feishu doc: HTML component blocks when HTML exists (no attachment cards, no screenshots of that HTML), images only when no HTML exists. Text-only prototype sections fail this check.
 - [ ] Each prototype group is ordered title → component block → page descriptions.
